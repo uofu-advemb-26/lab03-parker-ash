@@ -1,8 +1,11 @@
 Testing
 build
 log
+lib/
 
 *.log.*
 *-asciinema
 *.pid
 *-profile
+
+.cache/
